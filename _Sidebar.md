@@ -13,5 +13,5 @@
 * [Salir](Funciones-del-programa#salir)
 --------------
 #### Objetivos
-* [Fallados] 
-* [Conseguidos]
+* [Fallados](Objetivos#fallados)
+* [Conseguidos](Objetivos#conseguidos)
