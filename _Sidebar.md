@@ -3,10 +3,13 @@
 * [Diagrama de flujo](Diseño-del-programa)
 --------------
 #### Funciones del programa
+* Registrarse
 * [Iniciar sesión](Funciones-del-programa#inicio-de-sesión)
-* Imprimir datos de inicio de sesión
-* Imprimir datos del fichero
-* Opción de añadir datos al fichero
+* Consultar datos del fichero
+* Añadir datos al fichero
+* Media de los parámetros
+* Acerca de la aplicación
+* Información de los parámetros
 * Salir
 --------------
 #### Objetivos
