@@ -3,7 +3,7 @@
 * [Diagrama de flujo](Diseño-del-programa)
 --------------
 #### Funciones del programa
-* Iniciar sesión
+* [Iniciar sesión](Funciones-del-programa#inicio-de-sesión)
 * Imprimir datos de inicio de sesión
 * Imprimir datos del fichero
 * Opción de añadir datos al fichero
