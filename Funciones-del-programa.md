@@ -29,4 +29,9 @@ En la opción de iniciar sesión, lo que nos va a pedir el programa va a ser el 
 
 ### Consultar datos
 
+Una vez iniciado la sesión y haber guardado tus datos en el fichero de usuarios.txt, el propio programa de dará cinco opciones distintas: Consultar los datos ya introducidos, Añadir más datos al fichero, Obtener la media de los parámetros, Acerca de la aplicación, o Información sobre los parámetros.
+
+Si elegimos la opción de Consultar los datos, en este caso la opción 1, el programa nos abrirá el fichero de parámetros.txt, el cual está organizado por Distrito, y para Distrito de Madrid, tenemos distintas propiedades del agua como puede ser el pH, la Conductividad, la Turbidez, los Coliformes, y la Temperatura a la que se encuentra. 
+
+Esta opción es la indicada si tu intención es investigar que Distrito de Madrid tiene un agua de mejor calidad, si tu Distrito tiene un agua de alta calidad, o simplemente si la usas para
 
