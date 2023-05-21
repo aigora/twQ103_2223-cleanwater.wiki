@@ -8,7 +8,7 @@
 * [Consultar datos del fichero](Funciones-del-programa#consultar-datos)
 * [Añadir datos al fichero](Funciones-del-programa#añadir-datos)
 * [Media de los parámetros](Funciones-del-programa#media-de-los-parámetros)
-* [Acerca de la aplicación]
+* [Acerca de la aplicación](Funciones-del-programa#acerca-del-programa)
 * [Información de los parámetros]
 * [Salir]
 --------------
