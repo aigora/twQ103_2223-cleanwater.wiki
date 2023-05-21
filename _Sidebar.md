@@ -6,7 +6,7 @@
 * [Registrarse](Funciones-del-programa#registrarse)
 * [Iniciar sesión](Funciones-del-programa#inicio-de-sesión)
 * [Consultar datos del fichero](Funciones-del-programa#consultar-datos)
-* [Añadir datos al fichero]
+* [Añadir datos al fichero](Funciones-del-programa#añadir-datos)
 * [Media de los parámetros]
 * [Acerca de la aplicación]
 * [Información de los parámetros]
