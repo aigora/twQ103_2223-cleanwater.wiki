@@ -75,7 +75,21 @@ Esta opción es la indicada si eres un experto, si te dedicas al mundo del anál
 
 ### Media de los parámetros
 
-A TOPE CON ESTO ELENA
+En esta opción se muestra por pantalla la media de los parámetros existentes en el fichero, para ello comprobamos que el fichero de donde vamos a leer los datos funcione correctamente. Una vez comprobado declaramos un vector por cada variable a calcular en el que vamos a almacenar los valores correspondientes a cada uno de ellos.
+```
+           float phTotal=0, conducTotal=0, turbTotal=0, tempTotal=0;
+            float phTot[numParametros],condTot[numParametros],turbTot[numParametros],tempTot[numParametros];
+```
+A continuación, procedemos a recorrer el vector y a sumar cada uno de los valores. El sumatorio total de cada vector quedará guardado en otra variable que será dividida entre el numero de elemento danto lugar a la media.
+```
+            for (i = 0; i < numParametros; i++) {
+                phTot[i]=parametros[i].ph;
+                condTot[i]=parametros[i].conductividad;
+                turbTot[i]=parametros[i].turbidez;
+                tempTot[i]=parametros[i].temperatura;
+                
+            }
+``` 
 
 
 ### Acerca del programa
@@ -89,8 +103,11 @@ void imprimirInfo(){
 
 ### Información de los parámetros
 
-La quinta
+La quinta opción consiste en dar información sobre los parámetros que puedes anotar en este programa, así como su definición, para que sirve, y como afecta a los ciudadanos que toman un agua de baja calidad.
 
+### Salir
+
+La sexta y última opción del programa.
 
 
 
