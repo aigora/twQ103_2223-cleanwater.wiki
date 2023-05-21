@@ -8,3 +8,7 @@ Los objetivos que no hemos conseguido constan de:
 ### Conseguidos
 
 Los objetivos que si hemos conseguido son:
+
++ Estudiar los principales parámetros del agua de cada barrio de Madrid, y así poder saber su calidad.
++ Aprender las funcionalidades necesarias para realizar el trabajo, como pueden ser las funciones, los ficheros o los vectores de estructuras.
++ Recoger los distintos parámetro de cada distrito.
