@@ -48,3 +48,41 @@ Esta opción es la indicada si tu intención es investigar que Distrito de Madri
 
 ### Añadir datos
 
+La opción número dos consiste en añadir datos al fichero de parametros.txt, para ello introducimos una función para poder introducir los datos que queramos. Para poder utilizar esta opción, debes de saber de que Distrito es la fuente de la cual has cogido el agua que has analizado; una vez has puesto el distrito tienes que ir rellenando los datos pedidos, que en este caso son el pH, la conductividad, la turbidez, los coliformes y la temperatura. 
+
+Esta opción es la indicada si eres un experto, si te dedicas al mundo del análisis del agua, o si eres un ayudante de los distintos investigadores que quieren saber la calidad del agua, y para ello utilizan este programa porque ayuda a observar los datos obtenidos por otros investigadores y a compararlos con los tuyos, a hacer la media entre ellos y obtener un valor medio, o añadir tus propios datos para que otra gente pueda comprobarlos.
+```
+            i=0;
+            printf("Distrito:\t");
+            fflush(stdin);
+            gets(parametros[i].distrito);
+            printf("pH:\t");
+            fflush(stdin);
+            scanf("%f", &parametros[i].ph);
+            printf("Conductividad:\t");
+            fflush(stdin);
+            scanf("%f", &parametros[i].conductividad);
+            printf("Turbidez:\t");
+            fflush(stdin);
+            scanf("%f", &parametros[i].turbidez);
+            printf("Coliformes:\t");
+            fflush(stdin);
+            scanf("%d", &parametros[i].coliformes);
+            printf("Temperatura:\t");
+            fflush(stdin);
+            scanf("%f", &parametros[i].temperatura);
+```
+
+### Media de los parámetros
+
+A TOPE CON ESTO ELENA
+
+
+### Acerca del programa
+
+
+
+
+
+
+
