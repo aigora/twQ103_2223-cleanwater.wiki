@@ -3,7 +3,7 @@
 * [Diagrama de flujo](Diseño-del-programa)
 --------------
 #### Funciones del programa
-* Registrarse
+* [Registrarse](Funciones-del-programa#registrarse)
 * [Iniciar sesión](Funciones-del-programa#inicio-de-sesión)
 * Consultar datos del fichero
 * Añadir datos al fichero
