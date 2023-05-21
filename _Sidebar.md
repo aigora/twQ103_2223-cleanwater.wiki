@@ -7,7 +7,7 @@
 * [Iniciar sesión](Funciones-del-programa#inicio-de-sesión)
 * [Consultar datos del fichero](Funciones-del-programa#consultar-datos)
 * [Añadir datos al fichero](Funciones-del-programa#añadir-datos)
-* [Media de los parámetros]
+* [Media de los parámetros](Funciones-del-programa#media-de-los-parámetros)
 * [Acerca de la aplicación]
 * [Información de los parámetros]
 * [Salir]
