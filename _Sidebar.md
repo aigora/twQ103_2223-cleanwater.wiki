@@ -1,6 +1,6 @@
 
 #### Diseño del programa
-* Diagrama de flujo
+* [Diagrama de flujo](Diseño-del-programa)
 --------------
 #### Funciones del programa
 * Iniciar sesión
