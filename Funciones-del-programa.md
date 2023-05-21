@@ -80,6 +80,17 @@ A TOPE CON ESTO ELENA
 
 ### Acerca del programa
 
+La cuarta opción, trata de que se sepa un poco más de la historia de nuestro programa, todo lo que hay detrás, y como pensamos que ayuda la información dada en nuestro programa a los demás ciudadanos, he aquí un ejemplo:
+```
+void imprimirInfo(){
+    printf("CLEAN WATER\n\nÂ¡Bienvenidos a CleanWater!\n Somos una pagina web dedicada a recopilar datos sobre la calidad del agua en los distintos distritos de Madrid. Nuestra mision es proporcionar informacion precisa y actualizada sobre el estado del agua en cada area, para que los ciudadanos puedan tomar decisiones informadas sobre su consumo y uso.\n")
+}
+```
+
+### Información de los parámetros
+
+La quinta
+
 
 
 
