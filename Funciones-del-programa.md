@@ -33,5 +33,18 @@ Una vez iniciado la sesión y haber guardado tus datos en el fichero de usuarios
 
 Si elegimos la opción de Consultar los datos, en este caso la opción 1, el programa nos abrirá el fichero de parámetros.txt, el cual está organizado por Distrito, y para Distrito de Madrid, tenemos distintas propiedades del agua como puede ser el pH, la Conductividad, la Turbidez, los Coliformes, y la Temperatura a la que se encuentra. 
 
-Esta opción es la indicada si tu intención es investigar que Distrito de Madrid tiene un agua de mejor calidad, si tu Distrito tiene un agua de alta calidad, o simplemente si la usas para
+Esta opción es la indicada si tu intención es investigar que Distrito de Madrid tiene un agua de mejor calidad, si tu Distrito tiene un agua de alta calidad, o simplemente si te interesa la calidad del agua de Madrid.
+```
+            for (i = 0; i < numParametros; i++) {
+                printf("Distrito: %s\n", parametros[i].distrito);
+                printf("pH: %.2f\n", parametros[i].ph);
+                printf("Conductividad: %.2f\n", parametros[i].conductividad);
+                printf("Turbidez: %.2f\n", parametros[i].turbidez);
+                printf("Coliformes: %d\n", parametros[i].coliformes);
+                printf("Temperatura: %.2f\n", parametros[i].temperatura);
+                printf("\n");
+            }
+```
+
+### Añadir datos
 
