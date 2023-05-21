@@ -5,12 +5,12 @@
 #### Funciones del programa
 * [Registrarse](Funciones-del-programa#registrarse)
 * [Iniciar sesión](Funciones-del-programa#inicio-de-sesión)
-* Consultar datos del fichero
-* Añadir datos al fichero
-* Media de los parámetros
-* Acerca de la aplicación
-* Información de los parámetros
-* Salir
+* [Consultar datos del fichero](Funciones-del-programa#consultar-datos)
+* [Añadir datos al fichero]
+* [Media de los parámetros]
+* [Acerca de la aplicación]
+* [Información de los parámetros]
+* [Salir]
 --------------
 #### Objetivos
 * Fallados 
