@@ -10,8 +10,8 @@
 * [Media de los parámetros](Funciones-del-programa#media-de-los-parámetros)
 * [Acerca de la aplicación](Funciones-del-programa#acerca-del-programa)
 * [Información de los parámetros](Funciones-del-programa#información-de-los-parámetros)
-* [Salir]
+* [Salir](Funciones-del-programa#salir)
 --------------
 #### Objetivos
-* Fallados 
-* Conseguidos
+* [Fallados] 
+* [Conseguidos]
